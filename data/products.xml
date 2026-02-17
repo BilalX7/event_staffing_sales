@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+
+    <record id="product_event_waiter" model="product.template">
+        <field name="name">Event Waiter</field>
+        <field name="type">service</field>
+        <field name="list_price">20</field>
+        <field name="sale_ok">True</field>
+        <field name="purchase_ok">False</field>
+        <field name="invoice_policy">order</field>
+    </record>
+    <record id="product_event_bartender" model="product.template">
+        <field name="name">Event Bartender</field>
+        <field name="type">service</field>
+        <field name="list_price">25</field>
+        <field name="sale_ok">True</field>
+        <field name="purchase_ok">False</field>
+        <field name="invoice_policy">order</field>
+    </record>
+    <record id="product_event_security" model="product.template">
+        <field name="name">Event Security</field>
+        <field name="type">service</field>
+        <field name="list_price">30</field>
+        <field name="sale_ok">True</field>
+        <field name="purchase_ok">False</field>
+        <field name="invoice_policy">order</field>
+    </record>
+    <record id="product_staff_meal_allowance" model="product.template">
+        <field name="name">Staff Meal Allowance</field>
+        <field name="type">service</field>
+        <field name="list_price">15</field>
+        <field name="sale_ok">True</field>
+        <field name="purchase_ok">False</field>
+        <field name="invoice_policy">order</field>
+    </record>
+
+</odoo>

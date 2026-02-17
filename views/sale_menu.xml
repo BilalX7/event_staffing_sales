@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<odoo>
+
+    <record id="action_calculate_staffing_wizard" model="ir.actions.act_window">
+        <field name="name">Calculate Staffing</field>
+        <field name="res_model">calculate.staffing.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem
+        id="menu_calculate_staffing"
+        name="👥 Calculate Staffing"
+        parent="sale.sale_menu_root"
+        action="action_calculate_staffing_wizard"
+        sequence="100"
+    />
+
+</odoo>
